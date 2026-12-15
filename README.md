@@ -1,3 +1,5 @@
+This fork is closed. Please use upstream rotki (https://github.com/rotki/rotki), which is great software. We'll keep contributing upstream, and we're open any time the rotki team wants to revisit a local-indexer idea.
+
 <div id="top"></div>
 
 <p align="center">
